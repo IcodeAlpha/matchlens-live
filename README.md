@@ -1,6 +1,6 @@
 # MatchLens Live v0.8 — Broadcast UX update
 
-This is a drop-in replacement for your **existing frontend**. Backend remains unchanged.
+
 
 This is a xt/xg custom model and is the first step to involking football
 
